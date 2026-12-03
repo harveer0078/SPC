@@ -1,4 +1,4 @@
-//Swap Two Numbers using XOR
+// Swap Two Numbers using XOR
 
 #include <stdio.h>
 int main()
