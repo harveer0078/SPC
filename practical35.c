@@ -1,4 +1,4 @@
-// Topic: Smaller of Two Numbers Using Ternary Operator
+//  Smaller of Two Numbers Using Ternary Operator
 
 #include <stdio.h>
 
