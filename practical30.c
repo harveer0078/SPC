@@ -1,4 +1,4 @@
-// Topic: Electricity Bill Calculator
+//Electricity Bill Calculator
 
 #include <stdio.h>
 
