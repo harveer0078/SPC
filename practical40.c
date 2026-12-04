@@ -1,4 +1,4 @@
-// Topic: Sum and Product of Three Numbers
+// Sum and Product of Three Numbers
 
 #include <stdio.h>
 
