@@ -1,4 +1,4 @@
-// Topic: Check Positive Negative or Zero
+//Check Positive Negative or Zero
 
 #include <stdio.h>
     
