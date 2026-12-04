@@ -1,4 +1,4 @@
-// Topic: Student Grade Calculator
+// Student Grade Calculator
 
 #include<stdio.h>
     int main(){
