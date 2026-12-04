@@ -1,4 +1,4 @@
-// Topic: Positive Negative or Zero Using Ternary Operator
+//Positive Negative or Zero Using Ternary Operator
 
 #include <stdio.h>
 
