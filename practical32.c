@@ -1,4 +1,4 @@
-// Topic: Even or Odd Using Ternary Operator
+// Even or Odd Using Ternary Operator
 
 #include <stdio.h>
 
