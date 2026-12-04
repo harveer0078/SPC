@@ -1,4 +1,4 @@
-// Topic: Student Academic Performance Calculator
+//  Student Academic Performance Calculator
 
 #include <stdio.h>
 
