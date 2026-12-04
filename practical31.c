@@ -1,4 +1,4 @@
-// Topic: Employee Salary and Tax Calculator
+//Employee Salary and Tax Calculator
 
 #include <stdio.h>
 
