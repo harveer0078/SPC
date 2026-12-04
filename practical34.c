@@ -1,4 +1,4 @@
-// Topic: Age Eligibility Using Ternary Operator
+//  Age Eligibility Using Ternary Operator
 
 #include <stdio.h>
 
