@@ -1,4 +1,4 @@
-// Topic: Skip Number 3 Using Continue
+//  Skip Number 3 Using Continue
 
 #include <stdio.h>
 
