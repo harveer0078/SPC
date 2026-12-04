@@ -1,4 +1,4 @@
-// Topic: Largest of Three Numbers Using Ternary Operator
+//  Largest of Three Numbers Using Ternary Operator
 
 #include <stdio.h>
 
