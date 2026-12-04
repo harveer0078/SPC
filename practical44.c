@@ -1,4 +1,4 @@
-// Topic: Largest of Three Numbers Using Nested If
+// Largest of Three Numbers Using Nested If
 
 #include <stdio.h>
         
