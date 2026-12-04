@@ -1,4 +1,4 @@
-// Topic: Pass or Fail Using Ternary Operator
+//  Pass or Fail Using Ternary Operator
 
 #include <stdio.h>
 
